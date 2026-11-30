@@ -1,0 +1,26 @@
+{
+  "name": "ubercool-tech/engine-file-cache",
+  "description": "Simple Architecture Framework File Cache Component",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Engine\\Cache\\File\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Sergei Rybakov",
+      "email": "ubercool.tech@gmail.com"
+    }
+  ],
+  "require": {
+    "ubercool-tech/engine-core": "^2.0.1",
+    "ubercool-tech/engine-cache": "^1.0.1"
+  },
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  }
+}
